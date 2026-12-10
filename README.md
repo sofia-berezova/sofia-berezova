@@ -53,6 +53,20 @@ Here you can check out my practical projects:
 </div>
  
 ---
+
 <div align="center">
   <i>Let's connect and build something amazing together!</i>
+</div>
+
+### 🐍 Contribution Snake
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sofia-berezova/sofia-berezova/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sofia-berezova/sofia-berezova/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/sofia-berezova/sofia-berezova/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+ 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e76a8&height=100&section=footer" width="100%" />
 </div>
